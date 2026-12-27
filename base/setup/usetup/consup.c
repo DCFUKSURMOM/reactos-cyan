@@ -252,7 +252,7 @@ CONSOLE_ClearScreen(VOID)
      * function is currently not available in our console "emulation" layer).
      */
     FillConsoleOutputAttribute(StdOutput,
-                               FOREGROUND_GREEN | FOREGROUND_BLUE | BACKGROUND_GREEN | BACKGROUND_BLUE,
+                               FOREGROUND_GREEN | FOREGROUND_BLUE,
                                xScreen * yScreen,
                                coPos,
                                &Written);
