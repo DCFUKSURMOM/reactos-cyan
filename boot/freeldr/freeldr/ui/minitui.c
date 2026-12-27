@@ -38,7 +38,7 @@ BOOLEAN MiniTuiInitialize(VOID)
 #ifdef NTLDR_PROGRESSBAR
     UiTextColor = TuiTextToColor("Default");
 #else // BTMGR_PROGRESSBAR
-    UiTextColor = COLOR_GRAY;
+    UiTextColor = COLOR_CYAN;
 #endif
 
     UiStatusBarFgColor    = UiTextColor;

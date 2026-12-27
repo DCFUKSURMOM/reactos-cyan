@@ -182,7 +182,7 @@ DrawFileSystemList(
         coPos.X = List->Left;
         coPos.Y = List->Top + (SHORT)Index;
         FillConsoleOutputAttribute(StdOutput,
-                                   FOREGROUND_WHITE | BACKGROUND_BLUE,
+                                   FOREGROUND_GREEN | FOREGROUND_BLUE,
                                    sizeof(Buffer),
                                    coPos,
                                    &Written);

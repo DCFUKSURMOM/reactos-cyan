@@ -331,7 +331,7 @@ PopupError(PCCH Text,
     for (coPos.Y = yTop; coPos.Y < yTop + Height; coPos.Y++)
     {
         FillConsoleOutputAttribute(StdOutput,
-                                   FOREGROUND_RED | BACKGROUND_WHITE,
+                                   BACKGROUND_GREEN | BACKGROUND_BLUE,
                                    Width,
                                    coPos,
                                    &Written);
@@ -3826,7 +3826,7 @@ ProgressCountdown(
                                       10,
                                       24,
                                       TRUE,
-                                      FOREGROUND_RED | BACKGROUND_BLUE,
+                                      FOREGROUND_GREEN | FOREGROUND_BLUE,
                                       0,
                                       NULL,
                                       MUIGetString(STRING_REBOOTPROGRESSBAR),

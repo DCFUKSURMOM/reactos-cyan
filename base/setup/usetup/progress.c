@@ -328,7 +328,7 @@ CreateProgressBar(
     return CreateProgressBarEx(Left, Top, Right, Bottom,
                                TextTop, TextRight,
                                DoubleEdge,
-                               FOREGROUND_YELLOW | BACKGROUND_BLUE,
+                               FOREGROUND_GREEN | FOREGROUND_BLUE,
                                0,
                                DescriptionText,
                                "%-3lu%%",

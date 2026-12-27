@@ -400,7 +400,7 @@ PrintEmptyLine(
     if (ListUi->Line >= 0 && ListUi->Line <= Height)
     {
         FillConsoleOutputAttribute(StdOutput,
-                                   FOREGROUND_WHITE | BACKGROUND_BLUE,
+                                   FOREGROUND_GREEN | FOREGROUND_BLUE,
                                    Width,
                                    coPos,
                                    &Written);
@@ -439,8 +439,8 @@ PrintPartitionData(
 
     Attribute = (ListUi->CurrentDisk == DiskEntry &&
                  ListUi->CurrentPartition == PartEntry) ?
-                 FOREGROUND_BLUE | BACKGROUND_WHITE :
-                 FOREGROUND_WHITE | BACKGROUND_BLUE;
+                 BACKGROUND_GREEN | BACKGROUND_BLUE :
+                 FOREGROUND_GREEN | FOREGROUND_BLUE;
 
     if (ListUi->Line >= 0 && ListUi->Line <= Height)
     {
@@ -499,7 +499,7 @@ PrintDiskData(
     if (ListUi->Line >= 0 && ListUi->Line <= Height)
     {
         FillConsoleOutputAttribute(StdOutput,
-                                   FOREGROUND_WHITE | BACKGROUND_BLUE,
+                                   FOREGROUND_GREEN | FOREGROUND_BLUE,
                                    Width,
                                    coPos,
                                    &Written);

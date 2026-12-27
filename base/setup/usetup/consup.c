@@ -252,7 +252,7 @@ CONSOLE_ClearScreen(VOID)
      * function is currently not available in our console "emulation" layer).
      */
     FillConsoleOutputAttribute(StdOutput,
-                               FOREGROUND_BLUE | BACKGROUND_BLUE,
+                               FOREGROUND_GREEN | FOREGROUND_BLUE | BACKGROUND_GREEN | BACKGROUND_BLUE,
                                xScreen * yScreen,
                                coPos,
                                &Written);
@@ -266,7 +266,7 @@ CONSOLE_ClearScreen(VOID)
 
     /* Reset the actual foreground & background colors */
     FillConsoleOutputAttribute(StdOutput,
-                               FOREGROUND_WHITE | BACKGROUND_BLUE,
+                               FOREGROUND_GREEN | FOREGROUND_BLUE,
                                xScreen * yScreen,
                                coPos,
                                &Written);
@@ -287,7 +287,7 @@ CONSOLE_InvertTextXY(
         coPos.X = x;
 
         FillConsoleOutputAttribute(StdOutput,
-                                   FOREGROUND_BLUE | BACKGROUND_WHITE,
+                                   BACKGROUND_GREEN | BACKGROUND_BLUE,
                                    col,
                                    coPos,
                                    &Written);
@@ -309,7 +309,7 @@ CONSOLE_NormalTextXY(
         coPos.X = x;
 
         FillConsoleOutputAttribute(StdOutput,
-                                   FOREGROUND_WHITE | BACKGROUND_BLUE,
+                                   FOREGROUND_GREEN | FOREGROUND_BLUE,
                                    col,
                                    coPos,
                                    &Written);
@@ -372,7 +372,7 @@ CONSOLE_SetInputTextXY(
         Length = len - 1;
 
     FillConsoleOutputAttribute(StdOutput,
-                               BACKGROUND_WHITE,
+                               BACKGROUND_GREEN | BACKGROUND_BLUE,
                                len,
                                coPos,
                                &Written);
@@ -442,7 +442,7 @@ CONSOLE_SetStatusTextXV(
     coPos.X = 0;
     coPos.Y = yScreen - 1;
     FillConsoleOutputAttribute(StdOutput,
-                               BACKGROUND_WHITE,
+                               BACKGROUND_GREEN | BACKGROUND_BLUE,
                                xScreen,
                                coPos,
                                &Written);
@@ -550,7 +550,7 @@ CONSOLE_SetInvertedTextXY(
     Length = (ULONG)strlen(Text);
 
     FillConsoleOutputAttribute(StdOutput,
-                               FOREGROUND_BLUE | BACKGROUND_WHITE,
+                               BACKGROUND_GREEN | BACKGROUND_BLUE,
                                Length,
                                coPos,
                                &Written);
@@ -578,7 +578,7 @@ CONSOLE_SetHighlightedTextXY(
     Length = (ULONG)strlen(Text);
 
     FillConsoleOutputAttribute(StdOutput,
-                               FOREGROUND_WHITE | FOREGROUND_INTENSITY | BACKGROUND_BLUE,
+                               BACKGROUND_GREEN | BACKGROUND_BLUE,
                                Length,
                                coPos,
                                &Written);
